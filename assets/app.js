@@ -5,7 +5,7 @@ const routes = {
   publications: { file: 'publication', title: 'Publications' },
   people: { file: 'people', title: 'People' },
   teaching: { file: 'teaching', title: 'Teaching' },
-  about: { file: 'about', title: 'About' },
+  about: { file: 'about', title: 'About me' },
   contact: { file: 'contact', title: 'Contact' }
 };
 const view = document.querySelector('#view');
